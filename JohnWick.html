@@ -1,0 +1,144 @@
+<html>
+    <head>
+        <title>MISSION: KILL</title>
+        <style>
+            @layer headerline, johnwick;
+            @font-face{
+                font-family: "Akira";
+                src: url("Resources/Akira\ Expanded\ Demo.otf");
+            }
+            @font-face{
+                font-family: "Quitle";
+                src: url("Resources/Quitle.otf");
+            }
+            @font-face{
+                font-family: "Quitle Italic";
+                src: url("Resources/Quitle\ Italic.otf");
+            }
+            body{ 
+                background: #2B366D;
+                background: linear-gradient(45deg,rgba(43, 54, 109, 1) 15%, rgba(56, 53, 59, 1) 30%, rgba(71, 68, 77, 1) 50%, rgba(56, 53, 59, 1) 70%, rgba(52, 29, 79, 1) 100%);
+                margin: 0px;
+                font-size: 10px;
+                height: 100%;
+                overflow: hidden;
+            }
+            h1{
+                font-family: Akira;
+                font-size: 10dvh;
+                margin-top: 1%;
+                margin-left: 3%;
+                letter-spacing: 0.3dvw;
+            }
+            h2{
+                font-family: AKIRA;
+                font-size: 5dvh;
+                font-weight: 1000;
+            }
+            p{
+                font-family: Quitle;
+                font-size: 4dvh;
+                margin: 0px;
+            }
+            @layer headerline{
+                .my-slanted-div {
+                    position: absolute;
+                    bottom: 70%;
+                    left: 0px;
+                    width: 60%;
+                    padding-left: 0.5%;
+                    padding-top: 0.5%;
+                    padding-bottom: 0.5%;
+                    padding-right: 8% !important;
+                    background-color:#C02740;
+
+                    color: #FEFEFE;
+                    font-family: AKIRA;
+                    font-size: 5dvh;
+                    text-align: right;
+                }
+                .my-slanted-div:after {
+                    width: 8%;
+                    height: 98%;
+                    background:#C02740;
+                    position:absolute;
+
+                    content:' ';
+                    top: 2%;
+                    left: 95%;
+                    transform: skew(45deg);
+                }
+            }
+            @layer johnwick{
+                .johnwickimg{
+                    height: 85dvh;
+                    margin-left: 8%;
+                    position: absolute;
+                    bottom: 0px;
+                    float: left;
+                    filter: drop-shadow(0 0 0.75rem #151218);
+                }
+                .description{
+                    white-space: pre-line;
+                    color: #FEFEFE;
+                    margin-top: 10%;
+                    margin-right: 15%;
+                    float: right;
+                }
+                .button{
+                    border: 0px;
+                    padding: 3%;
+                    background-color: #C02740;
+                    color: #FEFEFE;
+                    font-family: Akira;
+                    font-size: 5dvh;
+                    letter-spacing: 0.1dvw;
+                    transition: 0.3s;
+                }
+                .button:hover{
+                    background-color: #FEFEFE;
+                    color: #C02740;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <script type="module">
+            import Chatbox from 'https://cdn.jsdelivr.net/npm/@chaindesk/embeds@latest/dist/chatbox/index.js';
+          
+            const widget = await Chatbox.initBubble({
+              agentId: 'cm9qo6420046ac6g6idpghrqc',
+    
+              // optional
+              // Provided context will be appended to the Agent system prompt
+              context: "The user you are talking to is an assassin tasked with killing John Wick. Be serious and do not talk with emojis.",
+            });
+          
+            // open the chat bubble
+            widget.open();
+          
+            // close the chat bubble
+            widget.close()
+          
+            // or 
+            widget.toggle()
+          </script>
+
+        <div class="my-slanted-div">
+            John Wick        
+        </div>
+        <div>
+            <h1><font color="#FEFEFE" style="text-shadow: 0 0 32px #D0D0D0;">MISSION:</font> <font color="#C02740" style="text-shadow: 0 0 32px #BB4157;">KILL</font></h1>
+            <img src="Resources/john wick.png" class="johnwickimg">
+            <div class="description">
+                <p><b>The Boogeyman</b></p>
+                <p>He is a man of focus, commitment, and
+                    sheer fucking will.</p>
+                <h2>BOUNTY: $40 MILLION</h2>
+                <form>
+                    <input type="button" value="ACCEPT" onclick="AI()" class="button">
+                </form>
+            </div>
+        </div>
+    </body>
+</html>
